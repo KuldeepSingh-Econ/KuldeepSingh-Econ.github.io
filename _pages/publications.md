@@ -46,7 +46,7 @@ author_profile: true
 <!-- ## Social Science -->
 ___
 
-* **Predicting the Effects of a Large-Scale Cash Transfer: Financial Frictions, Occupational Choice, and Local Labor Markets** _(with Paco Buera & Yongseok Shin)_ _Revise and Resubmit, Journal of Monetary Economics_ <br>
+* **Predicting the effects of a large-scale cash transfer: Financial frictions, occupational choice, and local labor markets** _(with Paco Buera & Yongseok Shin)_ _Revise and Resubmit, Journal of Monetary Economics_ <br>
 <span style="font-size:0.9em;">(CRNYU special issue on "Macroeconomic Consequences of Micro-Development Policies")</span> <br>
 <button class="link-btn" onclick="toggleAbstract('abstract3')">[abstract]</button>
 <a href="https://doi.org/10.1016/j.jmoneco.2026.104033" target="_blank" rel="noopener">[published]</a><br>
