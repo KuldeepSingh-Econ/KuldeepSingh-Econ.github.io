@@ -39,8 +39,11 @@ author_profile: true
     color: #0056b3;
     text-decoration: underline;
   }
-</style>
 
+  div[id^="abstract"] {
+    font-size: 0.85em;
+  }
+</style>
   
 
 <!-- ## Social Science -->
