@@ -41,7 +41,7 @@ author_profile: true
   }
 
   div[id^="abstract"] {
-    font-size: 0.85em;
+    font-size: 0.95em;
   }
 </style>
   
