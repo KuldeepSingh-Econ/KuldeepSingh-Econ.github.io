@@ -45,15 +45,13 @@ author_profile: true
 
 <!-- ## Social Science -->
 ___
-
 * **Predicting the effects of a large-scale cash transfer: Financial frictions, occupational choice, and local labor markets** _(with Paco Buera & Yongseok Shin)_, _Journal of Monetary Economics_, 2027 <br>
 <!-- <span style="font-size:0.9em;">(CRNYU special issue on "Macroeconomic Consequences of Micro-Development Policies")</span> <br> -->
 <button class="link-btn" onclick="toggleAbstract('abstract3')">[abstract]</button>
 <a href="https://doi.org/10.1016/j.jmoneco.2026.104033" target="_blank" rel="noopener">[published]</a><br>
-
-<div id="abstract3" style="display:none;">
-What are the macroeconomic and distributional effects of large cash transfers when implemented at scale? We develop a two-region, small open economy heterogeneous-agent model with occupational choice, financial and real frictions, and labor mobility across regions. We discipline the model with baseline data from a new large-scale experiment in rural Malawi. In the model, transfers generate a sharp increase in consumption and a more persistent expansion in productive expenditures, especially intermediate inputs. There is substantial heterogeneity within and across regions: lower-wealth households exhibit the largest consumption response, while wealthier entrepreneurs account for much of the expansion in capital and intermediate input use. Through labor-market spillovers, workers in non-treated regions benefit, whereas entrepreneurs there are adversely affected. These effects gradually dissipate as the economy converges back to its pre-transfer equilibrium.
-</div>
+  <div id="abstract3" style="display:none;">
+  What are the macroeconomic and distributional effects of large cash transfers when implemented at scale? We develop a two-region, small open economy heterogeneous-agent model with occupational choice, financial and real frictions, and labor mobility across regions. We discipline the model with baseline data from a new large-scale experiment in rural Malawi. In the model, transfers generate a sharp increase in consumption and a more persistent expansion in productive expenditures, especially intermediate inputs. There is substantial heterogeneity within and across regions: lower-wealth households exhibit the largest consumption response, while wealthier entrepreneurs account for much of the expansion in capital and intermediate input use. Through labor-market spillovers, workers in non-treated regions benefit, whereas entrepreneurs there are adversely affected. These effects gradually dissipate as the economy converges back to its pre-transfer equilibrium.
+  </div>
 
 * **Universal Basic Income for Developing Economies**<br>
 <button class="link-btn" onclick="toggleAbstract('abstract1')">[abstract]</button>
